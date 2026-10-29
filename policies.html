@@ -1,0 +1,615 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Booking Policies | Mon Rêve Beauty</title>
+
+    <meta name="description" content="Please review the booking, cancellation, rescheduling, late arrival, payment, and safety policies at Mon Rêve Beauty.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --mr-green: #343a24;
+            --mr-gold: #c6aa68;
+            --mr-cream: #f8f5ed;
+            --mr-background: #f4f0e7;
+            --mr-text: #343a24;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: "Montserrat", sans-serif;
+            background: var(--mr-background);
+            color: var(--mr-text);
+            line-height: 1.7;
+        }
+
+        /* HEADER */
+
+        .policies-header {
+            position: relative;
+            z-index: 10;
+            width: 100%;
+            min-height: 72px;
+            padding: 12px 3.2%;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 24px;
+            background: var(--mr-green);
+            border-bottom: 1px solid rgba(198, 170, 104, 0.35);
+        }
+
+        .policies-logo {
+            flex-shrink: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-decoration: none;
+            line-height: 1;
+        }
+
+        .policies-logo-name {
+            color: var(--mr-cream);
+            font-family: "Playfair Display", Georgia, serif;
+            font-size: clamp(28px, 2.5vw, 38px);
+            font-weight: 400;
+            letter-spacing: 0.12em;
+            white-space: nowrap;
+        }
+
+        .policies-logo-subtitle {
+            margin-top: 5px;
+            padding-left: 0.65em;
+            color: var(--mr-gold);
+            font-size: 9px;
+            letter-spacing: 0.65em;
+        }
+
+        .policies-nav {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: clamp(18px, 2.5vw, 42px);
+        }
+
+        .policies-nav a {
+            position: relative;
+            padding: 8px 0;
+            color: var(--mr-cream);
+            font-size: 11px;
+            font-weight: 500;
+            letter-spacing: 0.12em;
+            text-decoration: none;
+            white-space: nowrap;
+            transition: color 0.2s ease;
+        }
+
+        .policies-nav a:hover,
+        .policies-nav a.active {
+            color: var(--mr-gold);
+        }
+
+        .policies-nav a.active::after {
+            content: "";
+            position: absolute;
+            left: 0;
+            bottom: 0;
+            width: 100%;
+            height: 2px;
+            background: var(--mr-gold);
+        }
+
+        .policies-book-button {
+            flex-shrink: 0;
+            min-height: 39px;
+            padding: 0 19px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+            border: 1px solid var(--mr-gold);
+            border-radius: 30px;
+            color: var(--mr-cream);
+            background: transparent;
+            font-size: 10px;
+            font-weight: 500;
+            letter-spacing: 0.1em;
+            text-decoration: none;
+            white-space: nowrap;
+            transition: background 0.2s ease, color 0.2s ease;
+        }
+
+        .policies-book-button:hover {
+            background: var(--mr-gold);
+            color: var(--mr-green);
+        }
+
+        /* HERO */
+
+        .policies-hero {
+            padding: 95px 20px 80px;
+            background: var(--mr-green);
+            color: var(--mr-cream);
+            text-align: center;
+        }
+
+        .policies-eyebrow {
+            margin-bottom: 18px;
+            color: var(--mr-gold);
+            font-size: 10px;
+            font-weight: 500;
+            letter-spacing: 0.35em;
+            text-transform: uppercase;
+        }
+
+        .policies-hero h1 {
+            margin-bottom: 22px;
+            font-family: "Playfair Display", Georgia, serif;
+            font-size: clamp(42px, 6vw, 72px);
+            font-weight: 400;
+            line-height: 1.15;
+        }
+
+        .policies-hero p {
+            max-width: 580px;
+            margin: 0 auto;
+            color: rgba(248, 245, 237, 0.82);
+            font-size: 13px;
+            font-weight: 300;
+            line-height: 2;
+        }
+
+        .policies-divider {
+            width: 55px;
+            height: 1px;
+            margin: 30px auto 0;
+            background: var(--mr-gold);
+        }
+
+        /* INTRODUCTION */
+
+        .policies-intro {
+            max-width: 760px;
+            margin: 0 auto;
+            padding: 65px 25px 35px;
+            text-align: center;
+        }
+
+        .policies-intro p {
+            color: #686858;
+            font-size: 13px;
+            font-weight: 300;
+            line-height: 2;
+        }
+
+        /* POLICY CARDS */
+
+        .policies-content {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 20px 30px 90px;
+        }
+
+        .policy-card {
+            display: grid;
+            grid-template-columns: 80px 1fr;
+            gap: 25px;
+            padding: 35px 15px;
+            border-bottom: 1px solid rgba(52, 58, 36, 0.18);
+        }
+
+        .policy-number {
+            padding-top: 3px;
+            color: var(--mr-gold);
+            font-family: "Playfair Display", Georgia, serif;
+            font-size: 35px;
+            font-weight: 400;
+        }
+
+        .policy-card h2 {
+            margin-bottom: 12px;
+            font-family: "Playfair Display", Georgia, serif;
+            font-size: clamp(23px, 3vw, 30px);
+            font-weight: 400;
+            line-height: 1.4;
+        }
+
+        .policy-card p {
+            margin-bottom: 12px;
+            color: #686858;
+            font-size: 12px;
+            font-weight: 300;
+            line-height: 2;
+        }
+
+        .policy-card p:last-child {
+            margin-bottom: 0;
+        }
+
+        .policy-highlight {
+            color: var(--mr-green);
+            font-weight: 600;
+        }
+
+        /* BOOKING CTA */
+
+        .policies-cta {
+            padding: 65px 25px;
+            background: #eae5d9;
+            border-top: 1px solid rgba(198, 170, 104, 0.35);
+            text-align: center;
+        }
+
+        .policies-cta-label {
+            margin-bottom: 15px;
+            color: #8a7950;
+            font-size: 9px;
+            font-weight: 500;
+            letter-spacing: 0.3em;
+            text-transform: uppercase;
+        }
+
+        .policies-cta h2 {
+            margin-bottom: 18px;
+            font-family: "Playfair Display", Georgia, serif;
+            font-size: clamp(30px, 4vw, 43px);
+            font-weight: 400;
+        }
+
+        .policies-cta p {
+            max-width: 500px;
+            margin: 0 auto 28px;
+            color: #686858;
+            font-size: 12px;
+            font-weight: 300;
+            line-height: 2;
+        }
+
+        .policies-cta-button {
+            min-height: 46px;
+            padding: 0 25px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+            border: 1px solid var(--mr-green);
+            color: var(--mr-cream);
+            background: var(--mr-green);
+            font-size: 10px;
+            font-weight: 500;
+            letter-spacing: 0.12em;
+            text-decoration: none;
+            transition: background 0.2s ease, color 0.2s ease;
+        }
+
+        .policies-cta-button:hover {
+            color: var(--mr-green);
+            background: transparent;
+        }
+
+        /* FOOTER */
+
+        .policies-footer {
+            padding: 25px 20px;
+            background: var(--mr-green);
+            border-top: 1px solid rgba(198, 170, 104, 0.25);
+            color: rgba(248, 245, 237, 0.7);
+            text-align: center;
+            font-size: 9px;
+            letter-spacing: 0.08em;
+        }
+
+        .policies-footer a {
+            color: var(--mr-gold);
+            text-decoration: none;
+        }
+
+        .policies-footer a:hover {
+            text-decoration: underline;
+        }
+
+        /* RESPONSIVE */
+
+        @media (max-width: 1000px) {
+            .policies-header {
+                flex-wrap: wrap;
+                justify-content: center;
+                padding: 16px 3%;
+            }
+
+            .policies-nav {
+                flex-wrap: wrap;
+                gap: 12px 22px;
+            }
+        }
+
+        @media (max-width: 650px) {
+            .policies-header {
+                flex-direction: column;
+                gap: 17px;
+            }
+
+            .policies-nav {
+                gap: 12px 17px;
+            }
+
+            .policies-nav a {
+                font-size: 9px;
+                letter-spacing: 0.07em;
+            }
+
+            .policies-book-button {
+                min-height: 36px;
+            }
+
+            .policies-hero {
+                padding: 70px 22px 60px;
+            }
+
+            .policies-intro {
+                padding: 45px 25px 20px;
+            }
+
+            .policies-content {
+                padding: 10px 22px 60px;
+            }
+
+            .policy-card {
+                grid-template-columns: 42px 1fr;
+                gap: 15px;
+                padding: 28px 0;
+            }
+
+            .policy-number {
+                font-size: 27px;
+            }
+
+            .policies-cta {
+                padding: 50px 22px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header class="policies-header" id="top">
+
+        <a href="index.html" class="policies-logo" aria-label="Mon Rêve Beauty — Home">
+            <span class="policies-logo-name">MON RÊVE</span>
+            <span class="policies-logo-subtitle">BEAUTY</span>
+        </a>
+
+        <nav class="policies-nav" aria-label="Main navigation">
+            <a href="index.html">HOME</a>
+            <a href="services.html">SERVICES</a>
+            <a href="philosophy.html">OUR PHILOSOPHY</a>
+            <a href="gallery.html">GALLERY</a>
+            <a href="contact.html">CONTACT</a>
+        </nav>
+
+        <a
+            href="https://calendar.app.google/Y1FzsN2c7U6YqMTc6"
+            class="policies-book-button"
+            target="_blank"
+            rel="noopener noreferrer"
+        >
+            BOOK APPOINTMENT <span aria-hidden="true">↗</span>
+        </a>
+
+    </header>
+
+    <!-- HERO -->
+
+    <section class="policies-hero">
+
+        <p class="policies-eyebrow">A Note Before Your Visit</p>
+
+        <h1>Our Policies</h1>
+
+        <p>
+            To ensure a smooth, relaxing, and enjoyable experience for everyone,
+            please take a moment to review our booking policies before your appointment.
+        </p>
+
+        <div class="policies-divider"></div>
+
+    </section>
+
+    <!-- INTRODUCTION -->
+
+    <section class="policies-intro">
+
+        <p>
+            At Mon Rêve Beauty, we value your time and appreciate the trust
+            you place in us. These guidelines help us provide thoughtful,
+            professional service to every client.
+        </p>
+
+    </section>
+
+    <!-- POLICY DETAILS -->
+
+    <main class="policies-content">
+
+        <!-- 01: CANCELLATION -->
+
+        <section class="policy-card">
+
+            <div class="policy-number">01</div>
+
+            <div>
+                <h2>Cancellation Policy</h2>
+
+                <p>
+                    We kindly ask for at least 24 hours' notice for any appointment cancellation.
+                </p>
+
+                <p>
+                    Cancellations made less than 24 hours before the scheduled appointment
+                    will incur a cancellation fee equal to
+                    <span class="policy-highlight">50% of the service price.</span>
+                </p>
+
+                <p>
+                    Thank you for respecting our time and allowing us the opportunity
+                    to offer the appointment to another client.
+                </p>
+            </div>
+
+        </section>
+
+        <!-- 02: RESCHEDULING -->
+
+        <section class="policy-card">
+
+            <div class="policy-number">02</div>
+
+            <div>
+                <h2>Rescheduling Policy</h2>
+
+                <p>
+                    Appointments may be rescheduled without a fee when at least
+                    24 hours' notice is provided.
+                </p>
+
+                <p>
+                    Requests to reschedule made less than 24 hours before the
+                    scheduled appointment are subject to our cancellation policy.
+                </p>
+            </div>
+
+        </section>
+
+        <!-- 03: LATE ARRIVAL AND NO-SHOW -->
+
+        <section class="policy-card">
+
+            <div class="policy-number">03</div>
+
+            <div>
+                <h2>Late Arrival &amp; No-Show Policy</h2>
+
+                <p>
+                    We allow a 15-minute grace period for late arrivals.
+                </p>
+
+                <p>
+                    Clients arriving more than 15 minutes after their scheduled
+                    appointment time will be considered a no-show, and a
+                    <span class="policy-highlight">$40 no-show fee</span> will apply.
+                </p>
+
+                <p>
+                    Please arrive on time to ensure the best possible experience.
+                </p>
+            </div>
+
+        </section>
+
+        <!-- 04: PAYMENTS -->
+
+        <section class="policy-card">
+
+            <div class="policy-number">04</div>
+
+            <div>
+                <h2>Payments</h2>
+
+                <p>
+                    Payment is due on the day of the appointment.
+                    No deposit is required to book an appointment.
+                </p>
+            </div>
+
+        </section>
+
+        <!-- 05: CHILDREN -->
+
+        <section class="policy-card">
+
+            <div class="policy-number">05</div>
+
+            <div>
+                <h2>Children Policy</h2>
+
+                <p>
+                    For safety reasons, children are not permitted during appointments.
+                    We kindly ask clients to make appropriate arrangements before arriving.
+                </p>
+
+                <p>
+                    Thank you for your understanding and cooperation.
+                </p>
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- BOOKING CTA -->
+
+    <section class="policies-cta">
+
+        <p class="policies-cta-label">Your Moment Awaits</p>
+
+        <h2>Ready to Book?</h2>
+
+        <p>
+            We look forward to welcoming you to Mon Rêve Beauty.
+            Reserve your appointment and enjoy a moment dedicated to you.
+        </p>
+
+        <a
+            href="https://calendar.app.google/Y1FzsN2c7U6YqMTc6"
+            class="policies-cta-button"
+            target="_blank"
+            rel="noopener noreferrer"
+        >
+            BOOK YOUR APPOINTMENT <span aria-hidden="true">↗</span>
+        </a>
+
+    </section>
+
+    <!-- FOOTER -->
+
+    <footer class="policies-footer">
+
+        <p>
+            © <span id="current-year"></span> Mon Rêve Beauty.
+            All rights reserved.
+            &nbsp;|&nbsp;
+            <a href="contact.html">CONTACT</a>
+            &nbsp;|&nbsp;
+            <a href="#top">BACK TO TOP ↑</a>
+        </p>
+
+    </footer>
+
+    <script>
+        document.getElementById("current-year").textContent =
+            new Date().getFullYear();
+    </script>
+
+</body>
+</html>

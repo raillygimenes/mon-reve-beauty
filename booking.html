@@ -1,0 +1,825 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Reserve your moment of beauty at Mon Rêve Beauty.">
+  <title>Book Your Appointment | Mon Rêve Beauty</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+
+  <style>
+    :root {
+      --mr-green: #343a24;
+      --mr-green-deep: #262b1d;
+      --mr-gold: #b9a06a;
+      --mr-gold-light: #d9c89f;
+      --mr-cream: #f7f4ec;
+      --mr-paper: #fffdf8;
+      --mr-ink: #343a24;
+      --mr-muted: #77776b;
+      --mr-line: #e2dccd;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body.booking-page {
+      margin: 0;
+      background: var(--mr-cream);
+      color: var(--mr-ink);
+      font-family: "DM Sans", Arial, sans-serif;
+    }
+
+    a {
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    /* HEADER */
+
+    .booking-header {
+      width: 100%;
+      min-height: 78px;
+      padding: 14px clamp(20px, 4vw, 64px);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 28px;
+      background: var(--mr-green);
+      border-bottom: 1px solid rgba(217, 200, 159, 0.45);
+    }
+
+    .booking-logo {
+      flex-shrink: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      line-height: 1;
+      text-decoration: none;
+    }
+
+    .booking-logo-name {
+      color: var(--mr-cream);
+      font-family: "Playfair Display", Georgia, serif;
+      font-size: clamp(22px, 2vw, 29px);
+      font-weight: 400;
+      letter-spacing: 0.12em;
+      white-space: nowrap;
+    }
+
+    .booking-logo-subtitle {
+      margin-top: 6px;
+      padding-left: 0.65em;
+      color: var(--mr-gold-light);
+      font-size: 9px;
+      letter-spacing: 0.62em;
+    }
+
+    .booking-nav {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: clamp(13px, 2vw, 30px);
+    }
+
+    .booking-nav a {
+      position: relative;
+      padding: 9px 0;
+      color: #f7f4ec;
+      font-size: 10px;
+      font-weight: 500;
+      letter-spacing: 0.11em;
+      text-decoration: none;
+      white-space: nowrap;
+      transition: color 0.2s ease;
+    }
+
+    .booking-nav a:hover,
+    .booking-nav a.active {
+      color: var(--mr-gold-light);
+    }
+
+    .booking-nav a.active::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: 2px;
+      width: 100%;
+      height: 1px;
+      background: var(--mr-gold-light);
+    }
+
+    .booking-header-button {
+      flex-shrink: 0;
+      min-height: 40px;
+      padding: 0 17px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      border: 1px solid var(--mr-gold-light);
+      color: var(--mr-cream);
+      background: transparent;
+      font-size: 9px;
+      letter-spacing: 0.12em;
+      text-decoration: none;
+      white-space: nowrap;
+      transition: background 0.2s ease, color 0.2s ease;
+    }
+
+    .booking-header-button:hover {
+      background: var(--mr-gold-light);
+      color: var(--mr-green-deep);
+    }
+
+    /* INTRODUCTION */
+
+    .booking-intro {
+      position: relative;
+      overflow: hidden;
+      padding: clamp(58px, 8vw, 100px) 24px 58px;
+      text-align: center;
+      background:
+        radial-gradient(
+          ellipse at 50% 0%,
+          rgba(217, 200, 159, 0.18),
+          transparent 58%
+        ),
+        var(--mr-cream);
+    }
+
+    .booking-intro::before,
+    .booking-intro::after {
+      content: "";
+      position: absolute;
+      top: 50%;
+      width: clamp(40px, 12vw, 180px);
+      height: 1px;
+      background: var(--mr-gold-light);
+      opacity: 0.85;
+    }
+
+    .booking-intro::before {
+      left: 0;
+    }
+
+    .booking-intro::after {
+      right: 0;
+    }
+
+    .booking-eyebrow {
+      margin: 0 0 19px;
+      color: #8d7a4d;
+      font-size: 10px;
+      font-weight: 600;
+      letter-spacing: 0.27em;
+      text-transform: uppercase;
+    }
+
+    .booking-intro h1 {
+      margin: 0;
+      color: var(--mr-green);
+      font-family: "Playfair Display", Georgia, serif;
+      font-size: clamp(42px, 6.2vw, 76px);
+      font-weight: 400;
+      line-height: 1.08;
+      letter-spacing: -0.025em;
+    }
+
+    .booking-intro h1 em {
+      color: #92815a;
+      font-weight: 400;
+    }
+
+    .booking-intro-text {
+      max-width: 510px;
+      margin: 23px auto 0;
+      color: var(--mr-muted);
+      font-size: 13px;
+      line-height: 1.9;
+    }
+
+    .booking-ornament {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      margin: 28px auto 0;
+      color: var(--mr-gold);
+      font-size: 14px;
+    }
+
+    .booking-ornament::before,
+    .booking-ornament::after {
+      content: "";
+      width: 35px;
+      height: 1px;
+      background: var(--mr-gold-light);
+    }
+
+    /* BOOKING CARD */
+
+    .booking-main {
+      width: min(100% - 40px, 1060px);
+      margin: 0 auto;
+      padding: 0 0 clamp(65px, 9vw, 105px);
+    }
+
+    .booking-layout {
+      display: grid;
+      grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+      border: 1px solid rgba(185, 160, 106, 0.45);
+      background: var(--mr-paper);
+      box-shadow: 0 20px 60px rgba(38, 43, 29, 0.07);
+    }
+
+    /* GREEN PANEL */
+
+    .booking-aside {
+      position: relative;
+      overflow: hidden;
+      min-height: 440px;
+      padding: clamp(30px, 4vw, 55px);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      color: var(--mr-cream);
+      background: linear-gradient(
+        145deg,
+        rgba(38, 43, 29, 0.98),
+        rgba(52, 58, 36, 0.96)
+      );
+    }
+
+    .booking-aside::before,
+    .booking-aside::after {
+      content: "";
+      position: absolute;
+      pointer-events: none;
+      border: 1px solid rgba(217, 200, 159, 0.22);
+      border-radius: 50%;
+      width: 310px;
+      height: 310px;
+    }
+
+    .booking-aside::before {
+      right: -155px;
+      top: -115px;
+    }
+
+    .booking-aside::after {
+      right: -205px;
+      top: -65px;
+      width: 410px;
+      height: 410px;
+    }
+
+    .aside-top,
+    .aside-bottom {
+      position: relative;
+      z-index: 1;
+    }
+
+    .aside-label {
+      margin: 0 0 22px;
+      color: var(--mr-gold-light);
+      font-size: 9px;
+      font-weight: 600;
+      letter-spacing: 0.24em;
+      text-transform: uppercase;
+    }
+
+    .booking-aside h2 {
+      max-width: 330px;
+      margin: 0;
+      font-family: "Playfair Display", Georgia, serif;
+      font-size: clamp(32px, 3.4vw, 46px);
+      line-height: 1.17;
+      font-weight: 400;
+    }
+
+    .booking-aside h2 em {
+      color: var(--mr-gold-light);
+      font-weight: 400;
+    }
+
+    .aside-copy {
+      max-width: 300px;
+      margin: 20px 0 0;
+      color: rgba(247, 244, 236, 0.76);
+      font-size: 12px;
+      line-height: 1.9;
+    }
+
+    .aside-rule {
+      width: 42px;
+      height: 1px;
+      margin: 27px 0;
+      background: var(--mr-gold);
+    }
+
+    .aside-bottom p {
+      margin: 0;
+      color: var(--mr-gold-light);
+      font-family: "Playfair Display", Georgia, serif;
+      font-size: 18px;
+      font-style: italic;
+    }
+
+    /* BOOKING DETAILS */
+
+    .booking-panel {
+      padding: clamp(28px, 4.2vw, 58px);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .panel-kicker {
+      margin: 0 0 13px;
+      color: #8d7a4d;
+      font-size: 9px;
+      font-weight: 600;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+    }
+
+    .booking-panel h2 {
+      margin: 0;
+      color: var(--mr-green);
+      font-family: "Playfair Display", Georgia, serif;
+      font-size: clamp(29px, 3vw, 38px);
+      font-weight: 400;
+      line-height: 1.2;
+    }
+
+    .booking-panel-copy {
+      margin: 15px 0 26px;
+      color: var(--mr-muted);
+      font-size: 12px;
+      line-height: 1.9;
+    }
+
+    .booking-services {
+      display: grid;
+      gap: 0;
+      margin: 0 0 28px;
+      padding: 0;
+      list-style: none;
+      border-top: 1px solid var(--mr-line);
+    }
+
+    .booking-services li {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      padding: 14px 0;
+      border-bottom: 1px solid var(--mr-line);
+      color: var(--mr-ink);
+      font-size: 12px;
+    }
+
+    .booking-services li span:last-child {
+      color: #8d7a4d;
+      font-size: 9px;
+      letter-spacing: 0.13em;
+      text-transform: uppercase;
+      white-space: nowrap;
+    }
+
+    /* GOLD BOOKING BUTTON */
+
+    .booking-cta {
+      width: 100%;
+      min-height: 54px;
+      padding: 16px 20px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 13px;
+      border: 1px solid var(--mr-gold);
+      background: var(--mr-gold);
+      color: #fffdf8;
+      font-size: 10px;
+      font-weight: 600;
+      letter-spacing: 0.17em;
+      text-align: center;
+      text-decoration: none;
+      transition:
+        background 0.22s ease,
+        border-color 0.22s ease,
+        color 0.22s ease;
+    }
+
+    .booking-cta:hover {
+      border-color: var(--mr-green);
+      background: var(--mr-green);
+      color: var(--mr-cream);
+    }
+
+    .booking-cta span {
+      font-size: 17px;
+      line-height: 1;
+    }
+
+    .booking-note {
+      margin: 17px 0 0;
+      color: var(--mr-muted);
+      font-size: 10px;
+      line-height: 1.8;
+      text-align: center;
+    }
+
+    .booking-back-link {
+      display: inline-block;
+      margin-top: 24px;
+      color: var(--mr-green);
+      font-size: 11px;
+      letter-spacing: 0.04em;
+      text-align: center;
+      text-decoration: none;
+    }
+
+    .booking-back-link:hover {
+      color: #8d7a4d;
+    }
+
+    /* BENEFITS */
+
+    .booking-promise {
+      width: min(100% - 40px, 1060px);
+      margin: 0 auto;
+      padding: 0 0 62px;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+      text-align: center;
+    }
+
+    .promise-item {
+      padding: 8px 15px;
+    }
+
+    .promise-mark {
+      display: block;
+      margin-bottom: 11px;
+      color: #a58d58;
+      font-family: "Playfair Display", Georgia, serif;
+      font-size: 22px;
+    }
+
+    .promise-item h3 {
+      margin: 0 0 8px;
+      color: var(--mr-green);
+      font-family: "Playfair Display", Georgia, serif;
+      font-size: 19px;
+      font-weight: 400;
+    }
+
+    .promise-item p {
+      max-width: 240px;
+      margin: 0 auto;
+      color: var(--mr-muted);
+      font-size: 11px;
+      line-height: 1.8;
+    }
+
+    /* FOOTER */
+
+    .booking-footer {
+      min-height: 82px;
+      padding: 22px clamp(20px, 5vw, 70px);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      background: var(--mr-green-deep);
+      color: #e5dfd0;
+      font-size: 10px;
+      letter-spacing: 0.04em;
+    }
+
+    .booking-footer p {
+      margin: 0;
+    }
+
+    .booking-footer a {
+      color: var(--mr-gold-light);
+      text-decoration: none;
+    }
+
+    .booking-footer a:hover {
+      text-decoration: underline;
+    }
+
+    /* RESPONSIVE */
+
+    @media (max-width: 1050px) {
+      .booking-header {
+        flex-wrap: wrap;
+        justify-content: center;
+      }
+
+      .booking-nav {
+        flex-wrap: wrap;
+        gap: 10px 19px;
+      }
+    }
+
+    @media (max-width: 760px) {
+      .booking-layout {
+        grid-template-columns: 1fr;
+      }
+
+      .booking-aside {
+        min-height: 320px;
+      }
+
+      .booking-aside h2 {
+        max-width: 420px;
+      }
+
+      .booking-promise {
+        grid-template-columns: 1fr;
+        gap: 16px;
+      }
+    }
+
+    @media (max-width: 650px) {
+      .booking-header {
+        flex-direction: column;
+        gap: 17px;
+        padding: 20px 16px;
+      }
+
+      .booking-nav {
+        gap: 10px 15px;
+      }
+
+      .booking-nav a {
+        font-size: 9px;
+      }
+
+      .booking-header-button {
+        min-height: 42px;
+      }
+
+      .booking-intro {
+        padding: 55px 20px 44px;
+      }
+
+      .booking-intro::before,
+      .booking-intro::after {
+        width: 8vw;
+      }
+
+      .booking-intro h1 {
+        font-size: clamp(40px, 12vw, 58px);
+      }
+
+      .booking-main,
+      .booking-promise {
+        width: min(100% - 28px, 1060px);
+      }
+
+      .booking-main {
+        padding-bottom: 55px;
+      }
+
+      .booking-aside {
+        min-height: 330px;
+        padding: 30px 27px;
+      }
+
+      .booking-panel {
+        padding: 30px 25px;
+      }
+
+      .booking-services li {
+        font-size: 11px;
+      }
+
+      .booking-footer {
+        flex-direction: column;
+        text-align: center;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      *,
+      *::before,
+      *::after {
+        transition-duration: 0.01ms !important;
+      }
+    }
+  </style>
+</head>
+
+<body class="booking-page">
+
+  <!-- HEADER -->
+  <header class="booking-header" id="top">
+
+    <a href="index.html" class="booking-logo" aria-label="Mon Rêve Beauty — Home">
+      <span class="booking-logo-name">MON RÊVE</span>
+      <span class="booking-logo-subtitle">BEAUTY</span>
+    </a>
+
+    <nav class="booking-nav" aria-label="Main navigation">
+      <a href="index.html">HOME</a>
+      <a href="services.html">SERVICES</a>
+      <a href="philosophy.html">OUR PHILOSOPHY</a>
+      <a href="gallery.html">GALLERY</a>
+      <a href="contact.html">CONTACT</a>
+    </nav>
+
+    <a
+      href="https://calendar.app.google/Y1FzsN2c7U6YqMTc6"
+      class="booking-header-button"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      BOOK APPOINTMENT <span aria-hidden="true">↗</span>
+    </a>
+
+  </header>
+
+  <main>
+
+    <!-- INTRODUCTION -->
+    <section class="booking-intro">
+
+      <p class="booking-eyebrow">A LITTLE TIME, JUST FOR YOU</p>
+
+      <h1>
+        Your beauty,<br>
+        <em>your moment.</em>
+      </h1>
+
+      <p class="booking-intro-text">
+        Make space for yourself. Choose your treatment and reserve a moment
+        dedicated to feeling confident, cared for, and beautifully you.
+      </p>
+
+      <div class="booking-ornament" aria-hidden="true">✧</div>
+
+    </section>
+
+    <!-- BOOKING SECTION -->
+    <section class="booking-main" aria-label="Appointment booking">
+
+      <div class="booking-layout">
+
+        <!-- GREEN PANEL -->
+        <aside class="booking-aside">
+
+          <div class="aside-top">
+
+            <p class="aside-label">MON RÊVE BEAUTY</p>
+
+            <h2>
+              A ritual of<br>
+              <em>self-care.</em>
+            </h2>
+
+            <p class="aside-copy">
+              Thoughtful treatments, a personal touch, and time set aside
+              just for you. We look forward to welcoming you.
+            </p>
+
+            <div class="aside-rule"></div>
+
+          </div>
+
+          <div class="aside-bottom">
+            <p>Feel like yourself, only more radiant.</p>
+          </div>
+
+        </aside>
+
+        <!-- BOOKING DETAILS -->
+        <div class="booking-panel">
+
+          <p class="panel-kicker">Your next chapter starts here</p>
+
+          <h2>Let’s plan your visit.</h2>
+
+          <p class="booking-panel-copy">
+            Select a service below for inspiration, then use our booking
+            calendar to see available dates and times.
+          </p>
+
+          <ul class="booking-services">
+            <li>
+              <span>Lash Extensions &amp; Enhancements</span>
+              <span>01 · Lashes</span>
+            </li>
+
+            <li>
+              <span>Brow Design &amp; Treatments</span>
+              <span>02 · Brows</span>
+            </li>
+
+            <li>
+              <span>Hair Boost Treatment</span>
+              <span>03 · Hair</span>
+            </li>
+          </ul>
+
+          <a
+            href="https://calendar.app.google/Y1FzsN2c7U6YqMTc6"
+            class="booking-cta"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            BOOK YOUR APPOINTMENT
+            <span aria-hidden="true">↗</span>
+          </a>
+
+          <p class="booking-note">
+            You’ll be taken to our Google booking page to choose an available time.
+          </p>
+
+          <a href="services.html" class="booking-back-link">
+            Explore all services&nbsp; →
+          </a>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- BENEFITS -->
+    <section class="booking-promise" aria-label="Our approach">
+
+      <div class="promise-item">
+        <span class="promise-mark" aria-hidden="true">✧</span>
+        <h3>Personalized care</h3>
+        <p>
+          Every appointment begins with your preferences and your beauty goals.
+        </p>
+      </div>
+
+      <div class="promise-item">
+        <span class="promise-mark" aria-hidden="true">✧</span>
+        <h3>Your time matters</h3>
+        <p>
+          Choose an available time through our online booking calendar.
+        </p>
+      </div>
+
+      <div class="promise-item">
+        <span class="promise-mark" aria-hidden="true">✧</span>
+        <h3>A moment for you</h3>
+        <p>
+          Set aside a little time to pause, recharge, and feel your best.
+        </p>
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+
+  <a
+    class="brand brand-footer"
+    href="index.html"
+    aria-label="Mon Rêve Beauty — Home"
+    <div class="footer-links">
+    <a href="contact.html">CONTACT</a>
+    <span>|</span>
+    <a href="policies.html">POLICIES</a>
+    <span>|</span>
+    <a href="https://www.instagram.com/monrevb/"
+       target="_blank"
+       rel="noopener noreferrer">
+        INSTAGRAM
+    </a>
+</div>
+
+  <p>
+    © <span id="year"></span> Mon Rêve Beauty. All rights reserved.
+  </p>
+
+  <a href="#top" class="back-top">
+    Back to top ↑
+  </a>
+
+

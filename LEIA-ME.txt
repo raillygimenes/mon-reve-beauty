@@ -1,0 +1,5 @@
+Mon Rêve Beauty — cabeçalhos padronizados
+
+Arquivos incluídos: services.html, philosophy.html, gallery.html e contact.html.
+O index.html não foi alterado. O conteúdo principal de cada página foi preservado; foram acrescentados ajustes de CSS para padronizar o cabeçalho e a responsividade.
+Substitua os arquivos correspondentes no projeto do site depois de revisar/testar.

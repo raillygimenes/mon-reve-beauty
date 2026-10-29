@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 300" role="img" aria-labelledby="title desc">
+<title id="title">Mon Rêve Beauty</title><desc id="desc">Intertwined MR monogram above MON RÊVE and BEAUTY.</desc>
+<g fill="none" stroke="#454936" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M218 105 L218 28 L278 105 L278 28 L330 105"/>
+  <path d="M292 105 L292 28 Q292 19 302 19 L327 19 Q360 19 360 48 Q360 75 327 75 L292 75"/>
+  <path d="M292 75 L337 132 Q361 160 399 131"/>
+</g>
+<text x="310" y="207" text-anchor="middle" font-family="Bodoni MT, Didot, 'Times New Roman', serif" font-size="62" font-weight="700" letter-spacing="2.5" fill="#454936">MON RÊVE</text>
+<text x="310" y="252" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" letter-spacing="12" fill="#9A835B">BEAUTY</text>
+</svg>

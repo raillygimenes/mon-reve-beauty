@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="The Mon Rêve Beauty gallery is coming soon. A closer look at our artistry and beauty treatments.">
+  <title>Gallery | Mon Rêve Beauty</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+
+  <style>
+    :root {
+      --mr-green: #343a24;
+      --mr-green-deep: #262b1d;
+      --mr-gold: #b9a06a;
+      --mr-gold-light: #d9c89f;
+      --mr-cream: #f7f4ec;
+      --mr-paper: #fffdf8;
+      --mr-text: #343a24;
+      --mr-muted: #77776b;
+      --mr-border: #e2dccd;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body.gallery-page {
+      margin: 0;
+      background: var(--mr-cream);
+      color: var(--mr-text);
+      font-family: "DM Sans", Arial, sans-serif;
+    }
+    a { -webkit-tap-highlight-color: transparent; }
+
+    /* HEADER — matched to philosophy.html */
+    .philosophy-header {
+      position: relative;
+      z-index: 10;
+      width: 100%;
+      min-height: 72px;
+      padding: 12px 3.2%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      background: var(--mr-green);
+      border-bottom: 1px solid rgba(198, 170, 104, 0.35);
+    }
+    .philosophy-logo {
+      flex-shrink: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-decoration: none;
+      line-height: 1;
+    }
+    .philosophy-logo-name {
+      color: var(--mr-cream);
+      font-family: "Playfair Display", Georgia, serif;
+      font-size: clamp(28px, 2.5vw, 38px);
+      font-weight: 400;
+      letter-spacing: 0.12em;
+      white-space: nowrap;
+    }
+    .philosophy-logo-subtitle {
+      margin-top: 5px;
+      padding-left: 0.65em;
+      color: var(--mr-gold);
+      font-size: 9px;
+      letter-spacing: 0.65em;
+    }
+    .philosophy-nav {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: clamp(18px, 2.5vw, 42px);
+    }
+    .philosophy-nav a {
+      position: relative;
+      padding: 8px 0;
+      color: var(--mr-cream);
+      font-size: 11px;
+      font-weight: 500;
+      letter-spacing: 0.12em;
+      text-decoration: none;
+      white-space: nowrap;
+      transition: color 0.2s ease;
+    }
+    .philosophy-nav a:hover,
+    .philosophy-nav a.active { color: var(--mr-gold); }
+    .philosophy-nav a.active::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      width: 100%;
+      height: 2px;
+      background: var(--mr-gold);
+    }
+    .philosophy-header-button {
+      flex-shrink: 0;
+      min-height: 39px;
+      padding: 0 19px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      border: 1px solid var(--mr-gold);
+      border-radius: 30px;
+      color: var(--mr-cream);
+      background: transparent;
+      font-size: 10px;
+      font-weight: 500;
+      letter-spacing: 0.1em;
+      text-decoration: none;
+      white-space: nowrap;
+      transition: background 0.2s ease, color 0.2s ease;
+    }
+    .philosophy-header-button:hover {
+      background: var(--mr-gold);
+      color: var(--mr-green);
+    }
+
+    /* COMING SOON CONTENT */
+    .gallery-coming-soon {
+      min-height: 72vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: clamp(70px, 10vw, 120px) 24px;
+      text-align: center;
+      background:
+        radial-gradient(ellipse at 50% 0%, rgba(217, 200, 159, 0.2), transparent 60%),
+        var(--mr-cream);
+    }
+    .gallery-eyebrow {
+      margin: 0 0 24px;
+      color: #8d7a4d;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.27em;
+      text-transform: uppercase;
+    }
+    .gallery-ornament {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      margin: 0 auto 27px;
+      color: var(--mr-gold);
+      font-size: 15px;
+    }
+    .gallery-ornament::before,
+    .gallery-ornament::after {
+      content: "";
+      width: 38px;
+      height: 1px;
+      background: var(--mr-gold-light);
+    }
+    .gallery-coming-soon h1 {
+      max-width: 850px;
+      margin: 0 auto 25px;
+      color: var(--mr-green);
+      font-family: "Playfair Display", Georgia, serif;
+      font-size: clamp(40px, 6vw, 72px);
+      font-weight: 400;
+      line-height: 1.13;
+      letter-spacing: -0.02em;
+    }
+    .gallery-coming-soon h1 em {
+      color: #92815a;
+      font-weight: 400;
+    }
+    .gallery-message {
+      max-width: 490px;
+      margin: 0 auto 32px;
+      color: var(--mr-muted);
+      font-size: 14px;
+      line-height: 1.95;
+    }
+    .gallery-home-button {
+      min-height: 46px;
+      padding: 0 23px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border: 1px solid var(--mr-gold);
+      border-radius: 30px;
+      background: var(--mr-green);
+      color: var(--mr-cream);
+      font-size: 10px;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-decoration: none;
+      transition: background 0.2s ease, color 0.2s ease;
+    }
+    .gallery-home-button:hover {
+      background: var(--mr-gold);
+      color: var(--mr-green-deep);
+    }
+
+    /* FOOTER — shared site footer structure */
+    .site-footer {
+      min-height: 70px;
+      padding: 18px clamp(14px, 3.5vw, 49px);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      background: var(--mr-green);
+      color: #e5dfd0;
+      font-size: 11px;
+      letter-spacing: 0.04em;
+    }
+    .site-footer p { margin: 0; }
+    .footer-links {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .footer-links a,
+    .site-footer .back-top {
+      color: var(--mr-gold-light);
+      font-size: 9px;
+      letter-spacing: 0.1em;
+      text-decoration: none;
+    }
+    .footer-links a:hover,
+    .site-footer .back-top:hover { text-decoration: underline; }
+    .footer-links span { color: var(--mr-cream); opacity: 0.5; font-size: 9px; }
+
+    @media (max-width: 1050px) {
+      .philosophy-header { flex-wrap: wrap; justify-content: center; }
+      .philosophy-nav { flex-wrap: wrap; gap: 10px 19px; }
+    }
+    @media (max-width: 650px) {
+      .philosophy-header { flex-direction: column; gap: 17px; padding: 20px 16px; }
+      .philosophy-nav { gap: 10px 15px; }
+      .philosophy-nav a { font-size: 10px; letter-spacing: 0.08em; }
+      .philosophy-header-button { min-height: 42px; }
+      .gallery-coming-soon { min-height: 65vh; padding: 65px 22px; }
+      .gallery-coming-soon h1 { font-size: clamp(37px, 9vw, 48px); }
+      .gallery-message { font-size: 13px; }
+      .site-footer { flex-direction: column; text-align: center; gap: 13px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { transition-duration: 0.01ms !important; }
+    }
+  
+    /* Shared Mon Reve header styling */
+    .philosophy-header { min-height:72px; padding:12px 3.2%; gap:24px; font-family:"DM Sans", Arial, sans-serif; }
+    .philosophy-logo-name { font-size:clamp(28px, 2.5vw, 38px); }
+    .philosophy-nav { gap:clamp(18px, 2.5vw, 42px); }
+    .philosophy-nav a { font-size:11px; letter-spacing:.12em; }
+    .philosophy-nav a.active::after { height:2px; }
+    .philosophy-header-button { padding:0 19px; letter-spacing:.1em; }
+    @media(max-width:1050px) { .philosophy-header { flex-wrap:wrap; justify-content:center; } .philosophy-nav { flex-wrap:wrap; gap:10px 19px; } }
+    @media(max-width:650px) { .philosophy-header { flex-direction:column; gap:17px; padding:20px 16px; } .philosophy-nav { gap:10px 15px; } .philosophy-nav a { font-size:10px; letter-spacing:.08em; } .philosophy-header-button { min-height:42px; } }
+</style>
+</head>
+
+<body class="gallery-page">
+  <!-- HEADER: matches philosophy.html -->
+  <header class="philosophy-header" id="top">
+    <a href="index.html" class="philosophy-logo" aria-label="Mon Rêve Beauty — Home">
+      <span class="philosophy-logo-name">MON RÊVE</span>
+      <span class="philosophy-logo-subtitle">BEAUTY</span>
+    </a>
+
+    <nav class="philosophy-nav" aria-label="Main navigation">
+      <a href="index.html">HOME</a>
+      <a href="services.html">SERVICES</a>
+      <a href="philosophy.html">OUR PHILOSOPHY</a>
+      <a href="gallery.html" class="active" aria-current="page">GALLERY</a>
+      <a href="contact.html">CONTACT</a>
+    </nav>
+
+    <a href="https://calendar.app.google/Y1FzsN2c7U6YqMTc6"
+       class="philosophy-header-button"
+       target="_blank"
+       rel="noopener noreferrer">
+      BOOK APPOINTMENT <span aria-hidden="true">↗</span>
+    </a>
+  </header>
+
+  <main>
+    <section class="gallery-coming-soon">
+      <p class="gallery-eyebrow">OUR WORK</p>
+      <div class="gallery-ornament" aria-hidden="true">✧</div>
+
+      <h1>
+        A little more beauty,<br>
+        <em>coming soon.</em>
+      </h1>
+
+      <p class="gallery-message">
+        We're carefully preparing our gallery to share a closer look at our work,
+        our artistry, and the beauty behind every detail.
+        <br><br>
+        Something beautiful is on its way.
+      </p>
+
+      <a href="index.html" class="gallery-home-button">RETURN HOME&nbsp; ↗</a>
+    </section>
+  </main>
+
+  <!-- FOOTER: corrected markup based on philosophy.html -->
+  <footer class="site-footer">
+    <div class="footer-links">
+      <a href="contact.html">CONTACT</a>
+      <span>|</span>
+      <a href="policies.html">POLICIES</a>
+      <span>|</span>
+      <a href="https://www.instagram.com/monrevb/" target="_blank" rel="noopener noreferrer">INSTAGRAM</a>
+    </div>
+
+    <p>© <span id="year"></span> Mon Rêve Beauty. All rights reserved.</p>
+    <a href="#top" class="back-top">BACK TO TOP ↑</a>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

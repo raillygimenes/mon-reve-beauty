@@ -1,0 +1,1066 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta
+    name="description"
+    content="Discover the story, vision, and philosophy behind Mon Rêve Beauty."
+  >
+
+  <title>Our Philosophy | Mon Rêve Beauty</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap"
+    rel="stylesheet"
+  >
+
+  <link rel="stylesheet" href="css/style.css">
+
+  <style>
+    :root {
+      --mr-green: #343a24;
+      --mr-green-deep: #262b1d;
+      --mr-gold: #b9a06a;
+      --mr-gold-light: #d9c89f;
+      --mr-cream: #f7f4ec;
+      --mr-paper: #fffdf8;
+      --mr-text: #343a24;
+      --mr-muted: #77776b;
+      --mr-border: #e2dccd;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body.philosophy-page {
+      margin: 0;
+      background: var(--mr-cream);
+      color: var(--mr-text);
+      font-family: "DM Sans", Arial, sans-serif;
+    }
+
+    a {
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    /* HEADER */
+/* HEADER */
+/* HEADER */
+.philosophy-header {
+    position: relative;
+    z-index: 10;
+    width: 100%;
+    min-height: 72px;
+    padding: 12px 3.2%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    background: var(--mr-green);
+    border-bottom: 1px solid rgba(198, 170, 104, 0.35);
+}
+
+.philosophy-logo {
+    flex-shrink: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-decoration: none;
+    line-height: 1;
+}
+
+.philosophy-logo-name {
+    color: var(--mr-cream);
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: clamp(28px, 2.5vw, 38px);
+    font-weight: 400;
+    letter-spacing: 0.12em;
+    white-space: nowrap;
+}
+
+.philosophy-logo-subtitle {
+    margin-top: 5px;
+    padding-left: 0.65em;
+    color: var(--mr-gold);
+    font-size: 9px;
+    letter-spacing: 0.65em;
+}
+
+.philosophy-nav {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: clamp(18px, 2.5vw, 42px);
+}
+
+.philosophy-nav a {
+    position: relative;
+    padding: 8px 0;
+    color: var(--mr-cream);
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 0.12em;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: color 0.2s ease;
+}
+
+.philosophy-nav a:hover,
+.philosophy-nav a.active {
+    color: var(--mr-gold);
+}
+
+.philosophy-nav a.active::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    height: 2px;
+    background: var(--mr-gold);
+}
+
+.philosophy-header-button {
+    flex-shrink: 0;
+    min-height: 39px;
+    padding: 0 19px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    border: 1px solid var(--mr-gold);
+    border-radius: 30px;
+    color: var(--mr-cream);
+    background: transparent;
+    font-size: 10px;
+    font-weight: 500;
+    letter-spacing: 0.1em;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: background 0.2s ease, color 0.2s ease;
+}
+
+.philosophy-header-button:hover {
+    background: var(--mr-gold);
+    color: var(--mr-green);
+}
+    /* INTRODUCTION */
+
+    .philosophy-intro {
+      position: relative;
+      overflow: hidden;
+      padding: clamp(75px, 10vw, 125px) 24px 85px;
+      text-align: center;
+      background:
+        radial-gradient(
+          ellipse at 50% 0%,
+          rgba(217, 200, 159, 0.18),
+          transparent 58%
+        ),
+        var(--mr-cream);
+    }
+
+    .philosophy-intro::before,
+    .philosophy-intro::after {
+      content: "";
+      position: absolute;
+      top: 53%;
+      width: clamp(30px, 12vw, 180px);
+      height: 1px;
+      background: var(--mr-gold-light);
+    }
+
+    .philosophy-intro::before {
+      left: 0;
+    }
+
+    .philosophy-intro::after {
+      right: 0;
+    }
+
+    .philosophy-eyebrow {
+      margin: 0 0 22px;
+      color: #8d7a4d;
+      font-size: 20px;
+      font-weight: 600;
+      letter-spacing: 0.27em;
+      text-transform: uppercase;
+    }
+
+    .philosophy-intro h1 {
+      max-width: 900px;
+      margin: 0 auto;
+      color: var(--mr-green);
+      font-family: "Playfair Display", Georgia, serif;
+      font-size: clamp(30px, 4.55vw, 55px);
+      font-weight: 400;
+      line-height: 1.12;
+      letter-spacing: -0.025em;
+      text-align: center;
+    }
+
+    .philosophy-intro h1 em {
+      color: #92815a;
+      font-weight: 400;
+    }
+
+    .philosophy-intro-text {
+      max-width: 570px;
+      margin: 24px auto 0;
+      color: var(--mr-muted);
+      font-size: 15px;
+      line-height: 1.9;
+    }
+
+    .philosophy-ornament {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      margin: 30px auto 0;
+      color: var(--mr-gold);
+      font-size: 14px;
+    }
+
+    .philosophy-ornament::before,
+    .philosophy-ornament::after {
+      content: "";
+      width: 35px;
+      height: 1px;
+      background: var(--mr-gold-light);
+    }
+
+    /* OUR STORY */
+
+    .philosophy-story {
+      width: min(100% - 40px, 1060px);
+      margin: 0 auto;
+      padding: 0 0 100px;
+    }
+
+    .story-card {
+      display: grid;
+      grid-template-columns: 0.85fr 1.15fr;
+      border: 1px solid rgba(185, 160, 106, 0.4);
+      background: var(--mr-paper);
+      box-shadow: 0 20px 60px rgba(38, 43, 29, 0.045);
+    }
+
+    .story-side {
+      position: relative;
+      overflow: hidden;
+      min-height: 510px;
+      padding: clamp(35px, 5vw, 65px);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      background: var(--mr-green);
+      color: var(--mr-cream);
+    }
+
+    .story-side::before,
+    .story-side::after {
+      content: "";
+      position: absolute;
+      right: -120px;
+      bottom: -120px;
+      width: 330px;
+      height: 330px;
+      border: 1px solid rgba(217, 200, 159, 0.23);
+      border-radius: 50%;
+      pointer-events: none;
+    }
+
+    .story-side::after {
+      right: -165px;
+      bottom: -165px;
+      width: 420px;
+      height: 420px;
+    }
+
+    .story-side-top,
+    .story-side-bottom {
+      position: relative;
+      z-index: 1;
+    }
+
+    .story-side-label {
+      margin: 0 0 25px;
+      color: var(--mr-gold-light);
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 0.24em;
+      text-transform: uppercase;
+    }
+
+    .story-side h2 {
+      margin: 0;
+      font-family: "Playfair Display", Georgia, serif;
+      font-size: clamp(25px, 2.8vw, 36px);
+      font-weight: 400;
+      line-height: 1.18;
+    }
+
+    .story-side h2 em {
+      color: var(--mr-gold-light);
+      font-weight: 400;
+    }
+
+    .story-side-bottom p {
+      max-width: 280px;
+      margin: 50px 0 0;
+      color: var(--mr-gold-light);
+      font-family: "Playfair Display", Georgia, serif;
+      font-size: 15px;
+      font-style: italic;
+      line-height: 1.6;
+    }
+
+    .story-content {
+      padding: clamp(30px, 5vw, 65px);
+    }
+
+    .story-content .section-label {
+      margin: 0 0 18px;
+      color: #8d7a4d;
+      font-size: 9px;
+      font-weight: 600;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+    }
+
+    .story-content h2 {
+      margin: 0 0 24px;
+      color: var(--mr-green);
+      font-family: "Playfair Display", Georgia, serif;
+      font-size: clamp(21px, 2.45vw, 29px);
+      font-weight: 400;
+      line-height: 1.2;
+    }
+
+    .story-content p {
+      margin: 0 0 19px;
+      color: var(--mr-muted);
+      font-size: 15px;
+      line-height: 2;
+    }
+
+    .story-content p:last-child {
+      margin-bottom: 0;
+    }
+
+    .story-signature {
+      margin-top: 30px;
+      padding-top: 22px;
+      border-top: 1px solid var(--mr-border);
+      color: var(--mr-green);
+      font-family: "Playfair Display", Georgia, serif;
+      font-size: 14px;
+      font-style: italic;
+    }
+
+    /* FOUNDERS */
+
+    .founders-section {
+      padding: 85px 24px 95px;
+      background: #eeeadf;
+      text-align: center;
+    }
+
+    .founders-inner {
+      width: min(100%, 900px);
+      margin: 0 auto;
+    }
+
+    .section-eyebrow {
+      margin: 0 0 17px;
+      color: #8d7a4d;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.25em;
+      text-transform: uppercase;
+    }
+
+    .founders-section h2 {
+      margin: 0;
+      color: var(--mr-green);
+      font-family: "Playfair Display", Georgia, serif;
+      font-size: clamp(25px, 3.5vw, 36px);
+      font-weight: 400;
+    }
+
+    .founders-intro {
+      max-width: 550px;
+      margin: 18px auto 40px;
+      color: var(--mr-muted);
+      font-size: 15px;
+      line-height: 1.9;
+    }
+
+    .founders-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 20px;
+      text-align: left;
+      align-items: start;
+    }
+
+    .founder-card {
+      padding: 0 0 30px;
+      border: 1px solid rgba(185, 160, 106, 0.38);
+      background: var(--mr-paper);
+      overflow: hidden;
+      text-align: left;
+    }
+
+    .founder-photo {
+      width: 100%;
+      height: 420px;
+      display: block;
+      object-fit: cover;
+      object-position: center 35%;
+    }
+
+    /* Ajuste individual do enquadramento das fotos */
+
+    .founder-photo.gabi-photo {
+      object-position: center 30%;
+    }
+
+    .founder-photo.railly-photo {
+      object-position: center 35%;
+    }
+
+    .founder-info {
+      padding: 28px 30px 0;
+    }
+
+    .founder-card h3 {
+      margin: 0 0 12px;
+      color: var(--mr-green);
+      font-family: "Playfair Display", Georgia, serif;
+      font-size: 20px;
+      font-weight: 400;
+    }
+
+    .founder-card p {
+      margin: 0;
+      color: var(--mr-muted);
+      font-size: 15px;
+      line-height: 1.9;
+    }
+
+    .founder-experience {
+      display: inline-block;
+      margin-top: 22px;
+      padding-top: 13px;
+      border-top: 1px solid var(--mr-border);
+      color: #8d7a4d;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.13em;
+      text-transform: uppercase;
+    }
+
+    /* PHILOSOPHY STATEMENT */
+
+    .belief-section {
+      padding: clamp(60px, 8vw, 96px) 19px;
+      text-align: center;
+      background: var(--mr-cream);
+    }
+
+    .belief-inner {
+      max-width: 680px;
+      margin: 0 auto;
+    }
+
+    .belief-section h2 {
+      margin: 0 auto;
+      color: var(--mr-green);
+      font-family: "Playfair Display", Georgia, serif;
+      font-size: clamp(27px, 4.16vw, 48px);
+      font-weight: 400;
+      line-height: 1.22;
+    }
+
+    .belief-section h2 em {
+      color: #92815a;
+      font-weight: 400;
+    }
+
+    .belief-copy {
+      max-width: 496px;
+      margin: 21px auto 0;
+      color: var(--mr-muted);
+      font-size: 10.4px;
+      line-height: 2;
+    }
+
+    .belief-ornament {
+      margin-top: 22px;
+      color: var(--mr-gold);
+      font-size: 13px;
+    }
+
+    /* CLOSING CTA */
+
+    .philosophy-cta-section {
+      padding: 53px 24px;
+      text-align: center;
+      color: var(--mr-cream);
+      background: var(--mr-green-deep);
+    }
+
+    .philosophy-cta-section .cta-eyebrow {
+      margin: 0 0 18px;
+      color: var(--mr-gold-light);
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.25em;
+      text-transform: uppercase;
+    }
+
+    .philosophy-cta-section h2 {
+      max-width: 760px;
+      margin: 0 auto;
+      color: var(--mr-cream);
+      font-family: "Playfair Display", Georgia, serif;
+      font-size: clamp(22px, 3.5vw, 38px);
+      font-weight: 400;
+      line-height: 1.25;
+    }
+
+    .philosophy-cta-section h2 em {
+      color: var(--mr-gold-light);
+      font-weight: 400;
+    }
+
+    .philosophy-cta-text {
+      max-width: 500px;
+      margin: 20px auto 30px;
+      color: rgba(247, 244, 236, 0.75);
+      font-size: 15px;
+      line-height: 1.9;
+    }
+
+    .philosophy-cta-buttons {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 14px;
+    }
+
+    .philosophy-cta-button {
+      min-height: 48px;
+      padding: 15px 23px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      border: 1px solid var(--mr-gold);
+      background: var(--mr-gold);
+      color: #fffdf8;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-decoration: none;
+      transition: background 0.2s ease, color 0.2s ease;
+    }
+
+    .philosophy-cta-button:hover {
+      background: transparent;
+      color: var(--mr-gold-light);
+    }
+
+    .philosophy-cta-button.secondary {
+      border-color: rgba(217, 200, 159, 0.65);
+      background: transparent;
+      color: var(--mr-cream);
+    }
+
+    .philosophy-cta-button.secondary:hover {
+      background: var(--mr-gold-light);
+      color: var(--mr-green-deep);
+    }
+
+    /* FOOTER */
+
+    .philosophy-footer {
+      min-height: 58px;
+      padding: 15px clamp(14px, 3.5vw, 49px);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      background: var(--mr-green);
+      color: #e5dfd0;
+      font-size: 12px;
+      letter-spacing: 0.04em;
+    }
+
+    .philosophy-footer p {
+      margin: 0;
+    }
+
+    .philosophy-footer a {
+      color: var(--mr-gold-light);
+      text-decoration: none;
+    }
+
+    .philosophy-footer a:hover {
+      text-decoration: underline;
+    }
+
+    /* RESPONSIVE */
+
+    @media (max-width: 1050px) {
+      .philosophy-header {
+        flex-wrap: wrap;
+        justify-content: center;
+      }
+
+      .philosophy-nav {
+        flex-wrap: wrap;
+        gap: 10px 19px;
+      }
+    }
+
+    @media (max-width: 760px) {
+      .story-card {
+        grid-template-columns: 1fr;
+      }
+
+      .story-side {
+        min-height: 350px;
+      }
+
+      .founders-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .founder-photo {
+        height: 460px;
+      }
+    }
+
+    @media (max-width: 650px) {
+      .philosophy-header {
+        flex-direction: column;
+        gap: 17px;
+        padding: 20px 16px;
+      }
+
+      .philosophy-nav {
+        gap: 10px 15px;
+      }
+
+      .philosophy-nav a {
+  font-size: 11px;
+  letter-spacing: 0.08em;
+}
+
+      .philosophy-header-button {
+        min-height: 42px;
+      }
+
+      .philosophy-intro {
+        padding: 65px 20px 55px;
+      }
+
+      .philosophy-intro h1 {
+        font-size: clamp(27px, 7.7vw, 39px);
+      }
+
+      .philosophy-story {
+        width: min(100% - 28px, 1060px);
+        padding-bottom: 60px;
+      }
+
+      .story-side {
+        min-height: 320px;
+        padding: 30px 27px;
+      }
+
+      .story-content {
+        padding: 30px 25px;
+      }
+
+      .founders-section {
+        padding: 65px 20px;
+      }
+
+      .founder-card {
+        padding-bottom: 27px;
+      }
+
+      .founder-photo {
+        height: 420px;
+      }
+
+      .founder-info {
+        padding: 24px 22px 0;
+      }
+
+      .philosophy-footer {
+        flex-direction: column;
+        text-align: center;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      *,
+      *::before,
+      *::after {
+        transition-duration: 0.01ms !important;
+      }
+    }
+  
+    /* Shared Mon Reve header styling */
+    .philosophy-header { min-height:72px; padding:12px 3.2%; gap:24px; font-family:"DM Sans", Arial, sans-serif; }
+    .philosophy-logo-name { font-size:clamp(28px, 2.5vw, 38px); }
+    .philosophy-nav { gap:clamp(18px, 2.5vw, 42px); }
+    .philosophy-nav a { font-size:11px; letter-spacing:.12em; }
+    .philosophy-nav a.active::after { height:2px; }
+    .philosophy-header-button { padding:0 19px; letter-spacing:.1em; }
+    @media(max-width:1050px) { .philosophy-header { flex-wrap:wrap; justify-content:center; } .philosophy-nav { flex-wrap:wrap; gap:10px 19px; } }
+    @media(max-width:650px) { .philosophy-header { flex-direction:column; gap:17px; padding:20px 16px; } .philosophy-nav { gap:10px 15px; } .philosophy-nav a { font-size:10px; letter-spacing:.08em; } .philosophy-header-button { min-height:42px; } }
+</style>
+</head>
+
+<body class="philosophy-page">
+
+  <!-- HEADER -->
+  <header class="philosophy-header" id="top">
+
+    <a
+      href="index.html"
+      class="philosophy-logo"
+      aria-label="Mon Rêve Beauty — Home"
+    >
+      <span class="philosophy-logo-name">MON RÊVE</span>
+      <span class="philosophy-logo-subtitle">BEAUTY</span>
+    </a>
+
+    <nav class="philosophy-nav" aria-label="Main navigation">
+      <a href="index.html">HOME</a>
+      <a href="services.html">SERVICES</a>
+      <a
+        href="philosophy.html"
+        class="active"
+        aria-current="page"
+      >OUR PHILOSOPHY</a>
+      <a href="gallery.html">GALLERY</a>
+      <a href="contact.html">CONTACT</a>
+    </nav>
+
+    <a
+      href="https://calendar.app.google/Y1FzsN2c7U6YqMTc6"
+      class="philosophy-header-button"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      BOOK APPOINTMENT <span aria-hidden="true">↗</span>
+    </a>
+
+  </header>
+
+  <main>
+
+    <!-- INTRODUCTION -->
+    <section class="philosophy-intro">
+
+      <p class="philosophy-eyebrow">OUR PHILOSOPHY</p>
+
+      <h1>
+        Every dream begins<br>
+        <em>with a vision.</em>
+      </h1>
+
+      <p class="philosophy-intro-text">
+        A vision of beauty, artistry, and a more meaningful way to help women
+        feel confident in their own skin.
+      </p>
+
+      <div class="philosophy-ornament" aria-hidden="true">✧</div>
+
+    </section>
+
+    <!-- OUR STORY -->
+    <section class="philosophy-story">
+
+      <div class="story-card">
+
+        <aside class="story-side">
+
+          <div class="story-side-top">
+
+            <p class="story-side-label">THE STORY OF MON RÊVE</p>
+
+            <h2>
+              A dream<br>
+              of our own.<br>
+              <em>Created for you.</em>
+            </h2>
+
+          </div>
+
+          <div class="story-side-bottom">
+
+            <p>
+              Beauty is not a standard to meet. It is an expression of who you are.
+            </p>
+
+          </div>
+
+        </aside>
+
+        <div class="story-content">
+
+          <p class="section-label">WHERE IT ALL BEGAN</p>
+
+          <h2>More than a beauty studio.</h2>
+
+          <p>
+            Mon Rêve was born from a dream — a vision of beauty, artistry,
+            and a more meaningful way to make women feel confident in their own skin.
+          </p>
+
+          <p>
+            Founded by Gabriela Monteiro and Railly Gimenes, Mon Rêve brings
+            together years of experience, a shared passion for beauty, and a
+            commitment to thoughtful, personalized care.
+          </p>
+
+          <p>
+            More than a beauty studio, Mon Rêve represents growth,
+            transformation, and the courage to create something that truly
+            reflects who we are and what we believe in.
+          </p>
+
+          <p>
+            It is a space where every detail is intentional, every service
+            is personal, and every client is welcomed with care.
+          </p>
+
+          <div class="story-signature">
+            Gabriela Monteiro &amp; Railly Gimenes
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- FOUNDERS WITH PHOTOS -->
+    <section class="founders-section">
+
+      <div class="founders-inner">
+
+        <p class="section-eyebrow">THE WOMEN BEHIND THE DREAM</p>
+
+        <h2>Meet the founders.</h2>
+
+        <p class="founders-intro">
+          Two journeys, a shared passion, and one vision:
+          creating a beauty experience that feels personal.
+        </p>
+
+        <div class="founders-grid">
+
+          <!-- GABRIELA -->
+          <article class="founder-card">
+
+            <img
+              src="img/gabi-photo.png"
+              alt="Gabriela Monteiro, co-founder of Mon Rêve Beauty"
+              class="founder-photo gabi-photo"
+              loading="lazy"
+            >
+
+            <div class="founder-info">
+
+              <h3>Gabriela Monteiro</h3>
+
+              <p>
+                With over nine years of experience, Gabriela has refined her
+                artistry across a range of beauty services, bringing experience
+                and a thoughtful eye for detail to Mon Rêve.
+              </p>
+
+              <span class="founder-experience">
+                9+ Years of Experience
+              </span>
+
+            </div>
+
+          </article>
+
+          <!-- RAILLY -->
+          <article class="founder-card">
+
+            <img
+              src="img/railly-photo.png"
+              alt="Railly Gimenes, co-founder of Mon Rêve Beauty"
+              class="founder-photo railly-photo"
+              loading="lazy"
+            >
+
+            <div class="founder-info">
+
+              <h3>Railly Gimenes</h3>
+
+              <p>
+                With over six years of experience, Railly brings a passion for
+                beauty alongside broader knowledge of beauty and skin care,
+                helping shape the personalized experience at Mon Rêve.
+              </p>
+
+              <span class="founder-experience">
+                6+ Years of Experience
+              </span>
+
+            </div>
+
+          </article>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- OUR BELIEF -->
+    <section class="belief-section">
+
+      <div class="belief-inner">
+
+        <p class="section-eyebrow">WHAT WE BELIEVE</p>
+
+        <h2>
+          Beauty should never feel like a standard to meet,
+          but an <em>expression of individuality.</em>
+        </h2>
+
+        <p class="belief-copy">
+          Our philosophy is rooted in enhancing what already makes you
+          beautiful, with precision, elegance, and a touch of luxury in
+          every experience.
+        </p>
+
+        <div class="belief-ornament" aria-hidden="true">✧</div>
+
+      </div>
+
+    </section>
+
+    <!-- CLOSING CTA -->
+    <section class="philosophy-cta-section">
+
+      <p class="cta-eyebrow">A DREAM OF OUR OWN</p>
+
+      <h2>
+        Created for you to feel<br>
+        <em>your most beautiful.</em>
+      </h2>
+
+      <p class="philosophy-cta-text">
+        Discover thoughtful treatments and a personalized approach to beauty
+        at Mon Rêve.
+      </p>
+
+      <div class="philosophy-cta-buttons">
+
+        <a
+          href="services.html"
+          class="philosophy-cta-button"
+        >
+          EXPLORE OUR SERVICES <span aria-hidden="true">→</span>
+        </a>
+
+        <a
+          href="https://calendar.app.google/Y1FzsN2c7U6YqMTc6"
+          class="philosophy-cta-button secondary"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          BOOK YOUR APPOINTMENT <span aria-hidden="true">↗</span>
+        </a>
+
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+ <footer class="site-footer">
+
+  <a
+    class="brand brand-footer"
+    href="index.html"
+    aria-label="Mon Rêve Beauty — Home"
+    <div class="footer-links">
+    <a href="contact.html">CONTACT</a>
+    <span>|</span>
+    <a href="policies.html">POLICIES</a>
+    <span>|</span>
+    <a href="https://www.instagram.com/monrevb/"
+       target="_blank"
+       rel="noopener noreferrer">
+        INSTAGRAM
+    </a>
+</div>
+
+  <p>
+    © <span id="year"></span> Mon Rêve Beauty. All rights reserved.
+  </p>
+
+  <a href="#top" class="back-top">
+    Back to top ↑
+  </a>
+
+</footer>
+
+
+<!-- JAVASCRIPT -->
+<script src="js/main.js"></script>
+<script src="js/language.js"></script>
+
+<script>
+  const yearElement = document.getElementById("year");
+
+  if (yearElement) {
+    yearElement.textContent = new Date().getFullYear();
+  }
+</script>
+
+</body>
+</html>
+
+  </footer>
+
+  <script>
+    document.getElementById("philosophy-year").textContent =
+      new Date().getFullYear();
+  </script>
+
+</body>
+</html>
